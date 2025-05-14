@@ -4,7 +4,8 @@ For this map I want to go with a theme of a ruined prison. My core inspiration f
 All wads found here!
 https://www.quaddicted.com/files/wads/
 
-Metal.wad
+Metal.wad-
+![metal zip_metal wad](https://github.com/user-attachments/assets/23836f3e-8695-49ed-93eb-6d41d3c01a5c)
 
 ## Real World References
 ![gettyimages-10131257-170667a](https://github.com/user-attachments/assets/09504b05-6913-4b40-ae7b-88d6c12f16f9)
